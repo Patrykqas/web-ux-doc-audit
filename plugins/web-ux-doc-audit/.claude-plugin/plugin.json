@@ -1,0 +1,8 @@
+{
+  "name": "web-ux-doc-audit",
+  "version": "1.0.0",
+  "description": "Audyt zgodności UX/UI aplikacji webowej z dokumentacją w roli senior QA i senior UX/UI designera, z raportem HTML po polsku.",
+  "author": { "name": "Patrykqas" },
+  "repository": "https://github.com/Patrykqas/web-ux-doc-audit",
+  "keywords": ["qa", "ux", "ui", "audit", "design-qa", "documentation"]
+}

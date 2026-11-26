@@ -1,0 +1,15 @@
+{
+  "name": "web-ux-doc-audit",
+  "owner": { "name": "Patrykqas" },
+  "metadata": {
+    "description": "Audyt zgodności UX/UI aplikacji webowej z dokumentacją (senior QA + senior UX/UI) z raportem HTML ze screenami."
+  },
+  "plugins": [
+    {
+      "name": "web-ux-doc-audit",
+      "source": "./plugins/web-ux-doc-audit",
+      "description": "Porównuje aplikację webową z dokumentacją (repo, PDF, DOCX, XLSX, CSV, portal, screeny) i tworzy raport rozjazdów z dowodami „jak jest” i „jak powinno być”, rekomendacjami UX, statystykami i czasem trwania.",
+      "version": "1.0.0"
+    }
+  ]
+}
